@@ -1,6 +1,6 @@
 <div id = 'header' align = 'center'>
     <h1>Hi there, I'm Adilet!</h1>
-    <h3>Front-End Software Engineer from Almaty</h3>
+    <h3>FullStack Software Engineer from Almaty</h3>
 </div>
 <div id = 'socials' align = 'center'>
     <a href = "https://www.linkedin.com/in/adilet-maidankhan/">
